@@ -1,4 +1,4 @@
-# tomo-mt-subtraction
+# mt-subtract
 
 Subtract the microtubule lattice from cryo-ET tilt images, so that what is bound to or inside
 the microtubules can be averaged without the lattice dominating the alignment.
@@ -18,9 +18,9 @@ glue between those and Warp.
 ## Install
 
 ```bash
-git clone --recursive <this repo>
+git clone --recursive https://github.com/mgflast/mt-subtract
 pip install easymode numpy scipy pandas mrcfile starfile
-chmod +x tomo-mt-subtraction/external/tubulin-lattice-subtraction/bin/mrc_2d_curve_weaken
+chmod +x mt-subtract/external/tubulin-lattice-subtraction/bin/mrc_2d_curve_weaken
 ```
 
 `WarpTools` must be on your `PATH`.
@@ -38,7 +38,7 @@ easymode pick microtubule --data segmented --output coordinates/microtubule --fi
 
 # 3. project the traces into the tilt images and subtract
 cp -r warp_frameseries/average warp_frameseries/average_mt_subtracted
-python /path/to/tomo-mt-subtraction/mt_subtract.py
+python /path/to/mt-subtract/mt_subtract.py
 
 # 4. make Warp use the subtracted images, and reconstruct
 mv warp_frameseries/average warp_frameseries/average_original
