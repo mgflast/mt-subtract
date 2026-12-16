@@ -1,0 +1,6 @@
+[submodule "external/multi-curve-fitting"]
+	path = external/multi-curve-fitting
+	url = https://github.com/PengxinChai/multi-curve-fitting
+[submodule "external/tubulin-lattice-subtraction"]
+	path = external/tubulin-lattice-subtraction
+	url = https://github.com/PengxinChai/tubulin-lattice-subtraction
