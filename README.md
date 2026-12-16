@@ -15,6 +15,11 @@ The subtraction itself is done by Pengxin Chai's
 ([paper](https://www.biorxiv.org/content/10.1101/2022.08.17.504273v1)). `mt_subtract.py` is the
 glue between those and Warp.
 
+![Original tomogram, subtracted signal, and tomogram with the microtubules subtracted](mt_subtraction.webp)
+
+*Left: original tomogram. Middle: what was subtracted. Right: the result. Densities inside the
+microtubules stay behind.*
+
 ## Install
 
 ```bash
